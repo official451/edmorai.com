@@ -10,7 +10,7 @@
     />
     <meta name="theme-color" content="#061b2d" />
     <link rel="canonical" href="https://edmor-technology.a0938528939.chatgpt.site" />
-    <link rel="icon" type="image/png" href="edmor-mark.png" />
+    <link rel="icon" type="image/png" href="assets/edmor-mark.png" />
     <style>
       :root {
         --ink: #122735;
@@ -264,19 +264,11 @@
           0 0 0 12rem rgba(135, 201, 230, 0.018);
       }
 
-    .hero-grid {
+      .hero-grid {
         display: grid;
-        /* 將 minmax(22rem, ...) 改為 minmax(0, ...)，防止右側強行佔用過大寬度 */
-        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-        gap: clamp(1.5rem, 4vw, 3.5rem); /* 適度縮小 gap，釋放寬度給內容 */
+        grid-template-columns: minmax(0, 1.08fr) minmax(22rem, 0.92fr);
+        gap: clamp(3rem, 8vw, 7rem);
         align-items: center;
-      }
-      
-      /* 螢幕較窄時（例如 992px 以下）改為單欄上下排列，避免左右互相擠壓 */
-      @media (max-width: 992px) {
-        .hero-grid {
-          grid-template-columns: 1fr;
-        }
       }
 
       .eyebrow {
@@ -1442,12 +1434,13 @@
       }
     </style>
     <link rel="stylesheet" href="effects.css" />
+    <link rel="stylesheet" href="editorial.css?v=6" />
   </head>
   <body>
     <noscript><style>.reveal { opacity: 1; transform: none; }.intro-loader { display: none; }</style></noscript>
     <div class="intro-loader" id="intro-loader" role="status" aria-live="polite">
       <div class="intro-loader__inner">
-        <img src=" edmor-mark.png" alt="" />
+        <img src="assets/edmor-mark.png" alt="" />
         <p><span>const</span> realWorld = <strong>await</strong> EDMOR.understand(context);</p>
         <div class="intro-loader__track"><i></i></div>
         <button type="button" id="skip-intro">SKIP INTRO</button>
@@ -1461,7 +1454,7 @@
     <header class="site-header" id="site-header">
       <div class="container nav-wrap">
         <a class="brand" href="#top" aria-label="EDMOR Technology 首頁">
-          <img src=" edmor-logo.png" alt="EDMOR Technology" />
+          <img src="assets/edmor-logo.png" alt="EDMOR Technology" />
         </a>
         <button
           class="menu-toggle"
@@ -1475,7 +1468,6 @@
         <nav class="site-nav" id="site-nav" aria-label="主要導覽">
           <a href="#approach">核心方法</a>
           <a href="#capabilities">服務能力</a>
-          <a href="#tailu">產品案例</a>
           <a href="#team">團隊</a>
           <a href="#about">關於 EDMOR</a>
           <a class="nav-cta" href="#contact">合作洽談</a>
@@ -1501,7 +1493,7 @@
           <div class="context-field reveal" aria-label="EDMOR 將多元訊號轉化為決策支援的示意圖">
             <span class="field-axis" aria-hidden="true"></span>
             <div class="field-core">
-              <img src=" edmor-mark.png" alt="" />
+              <img src="assets/edmor-mark.png" alt="" />
             </div>
             <div class="field-label"><span>影像</span></div>
             <div class="field-label"><span>語音</span></div>
@@ -1521,7 +1513,7 @@
               <div class="signal-orbit signal-orbit--two"></div>
               <div class="signal-window">
                 <span class="signal-noise"></span>
-                <img src=" edmor-mark.png" alt="" />
+                <img src="assets/edmor-mark.png" alt="" />
               </div>
               <span class="signal-coord">25.0330° N<br />121.5654° E</span>
             </div>
@@ -1668,61 +1660,6 @@
         </div>
       </section>
 
-      <section class="section tailu" id="tailu" aria-labelledby="tailu-title">
-        <div class="tailu-showcase container">
-          <div class="tailu-intro reveal">
-            <div>
-              <p class="eyebrow">Product case · TailU</p>
-              <h2 id="tailu-title">把毛孩的日常，放進一個<span>可以互動的世界。</span></h2>
-            </div>
-            <p>
-              TailU 從影像與行為訊號理解毛孩的情緒與照護情境，串起記錄、社群、活動與 AI 互動，讓每一次陪伴都有跡可循。
-            </p>
-          </div>
-
-          <div class="app-tabs reveal" role="tablist" aria-label="TailU 功能畫面">
-            <button class="is-active" type="button" role="tab" aria-selected="true" data-app-index="0">探索</button>
-            <button type="button" role="tab" aria-selected="false" data-app-index="1">地圖</button>
-            <button type="button" role="tab" aria-selected="false" data-app-index="2">分析</button>
-            <button type="button" role="tab" aria-selected="false" data-app-index="3">毛孩</button>
-            <button type="button" role="tab" aria-selected="false" data-app-index="4">聊天</button>
-            <button type="button" role="tab" aria-selected="false" data-app-index="5">AI 破冰</button>
-            <button type="button" role="tab" aria-selected="false" data-app-index="6">活動</button>
-          </div>
-
-          <div class="app-experience reveal">
-            <div class="app-deck" id="app-deck" tabindex="0" aria-label="TailU 應用程式畫面輪播，可使用左右方向鍵切換">
-              <figure class="app-screen is-active" data-app-screen="0"><img src="discover.webp" width="622" height="1180" loading="lazy" alt="TailU 探索動態與毛孩社群畫面" /></figure>
-              <figure class="app-screen" data-app-screen="1"><img src="map.webp" width="622" height="1180" loading="lazy" alt="TailU 附近毛孩與地圖畫面" /></figure>
-              <figure class="app-screen" data-app-screen="2"><img src="analysis.webp" width="622" height="1180" loading="lazy" alt="TailU 行為分析紀錄畫面" /></figure>
-              <figure class="app-screen" data-app-screen="3"><img src="profile.webp" width="622" height="1180" loading="lazy" alt="TailU 毛孩個人檔案畫面" /></figure>
-              <figure class="app-screen" data-app-screen="4"><img src="chat.webp" width="622" height="1180" loading="lazy" alt="TailU 毛孩好友聊天畫面" /></figure>
-              <figure class="app-screen" data-app-screen="5"><img src="icebreaker.webp" width="622" height="1180" loading="lazy" alt="TailU AI 破冰互動畫面" /></figure>
-              <figure class="app-screen" data-app-screen="6"><img src="event.webp" width="622" height="1180" loading="lazy" alt="TailU 毛孩活動探索畫面" /></figure>
-              <span class="app-deck__glow" aria-hidden="true"></span>
-            </div>
-
-            <div class="app-caption" aria-live="polite">
-              <span class="app-caption__index"><b id="app-current">01</b> / 07</span>
-              <p class="eyebrow" id="app-label">DISCOVER TOGETHER</p>
-              <h3 id="app-title">探索彼此的毛孩日常</h3>
-              <p id="app-description">在動態牆記錄生活、找到同頻夥伴，讓陪伴從一段內容開始。</p>
-              <div class="app-controls">
-                <button type="button" id="app-prev" aria-label="上一個 TailU 畫面">←</button>
-                <button type="button" id="app-next" aria-label="下一個 TailU 畫面">→</button>
-                <span>DRAG TO EXPLORE</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="tailu-method" aria-label="TailU 核心流程">
-            <span><b>01</b>辨識影像與行為</span>
-            <span><b>02</b>理解情緒與情境</span>
-            <span><b>03</b>提供照護與互動建議</span>
-          </div>
-        </div>
-      </section>
-
       <section class="section advantages" aria-labelledby="advantages-title">
         <div class="container">
           <div class="section-head reveal">
@@ -1782,21 +1719,21 @@
           <div class="team-layout">
             <div class="team-rail reveal" role="group" aria-label="EDMOR 團隊成員">
               <button class="team-card is-active" type="button" aria-pressed="true" aria-controls="team-detail"
-                data-name="洪子峰" data-en="Morris Hung" data-role="共同創辦人暨董事長"
-                data-bio="負責產業策略、資源整合、產學合作與市場商業化規劃。"
-                data-edu="國立臺北科技大學經營管理研究所（EMBA）"
+                data-name="洪子峰" data-en="Morris Hung" data-role="Co-founder &amp; Chairman｜共同創辦人暨董事長"
+                data-bio="Morris 擁有跨國半導體產業、企業管理及創業經驗，曾任台灣東芝電子處長、台灣英飛凌資深經理，金寶集團董事長特助，並具國立臺北科技大學 EMBA 背景。&#10;&#10;2023 年共同創立 ProfitRiver（潤江有限公司），累積企業營運與跨產業經營經驗。&#10;&#10;作為 EDMOR 共同創辦人暨董事長，Morris 聚焦於企業長期策略、公司治理、資本規劃及策略合作，致力於整合技術與產業資源，推動 AI 技術商業化及跨產業應用。"
+                data-edu="國立臺北科技大學 EMBA"
                 data-exp="台灣東芝電子處長、台灣英飛凌資深經理、金寶集團董事長特助">
                 <span class="team-card__number">01</span>
-                <span class="team-card__portrait"><img src="morris-hung.webp" width="720" height="1080" loading="lazy" alt="Morris Hung 手作黏土風角色" /></span>
+                <span class="team-card__portrait"><img src="assets/team/morris-hung.webp" width="720" height="1080" loading="lazy" alt="Morris Hung 手作黏土風角色" /></span>
                 <span class="team-card__meta"><b>Morris Hung</b><small>共同創辦人暨董事長</small></span>
               </button>
               <button class="team-card" type="button" aria-pressed="false" aria-controls="team-detail"
-                data-name="郭承翰" data-en="Edward Kuo" data-role="共同創辦人暨執行長"
-                data-bio="統籌公司策略與營運，負責關鍵合作談判與跨域資源整合。"
+                data-name="郭承翰" data-en="Edward Kuo" data-role="Co-founder &amp; CEO｜共同創辦人暨執行長"
+                data-bio="Edward 擁有逾十年的跨國半導體產業、國際市場行銷及商業發展經驗，曾任台灣東芝電子及台灣英飛凌資深經理，並於日本東芝總公司擔任市場行銷部經理兩年負責全球市場策略，具備海外工作經驗與全球化商業視野。&#10;&#10;2023 年共同創立 ProfitRiver（潤江有限公司），累積企業經營、產品開發與商業模式建構經驗。&#10;&#10;作為 EDMOR 共同創辦人暨執行長，Edward 主導企業發展策略、產品願景、商業模式與組織發展，致力於將 AI 技術轉化為具有實際市場價值與規模化潛力的產品及事業。"
                 data-edu="東吳大學英文系"
                 data-exp="Toshiba Market Dept.；Infineon Distribution, EMS & Mass Market">
                 <span class="team-card__number">02</span>
-                <span class="team-card__portrait"><img src="edward-kuo.webp" width="720" height="1080" loading="lazy" alt="Edward Kuo 手作黏土風角色" /></span>
+                <span class="team-card__portrait"><img src="assets/team/edward-kuo.webp" width="720" height="1080" loading="lazy" alt="Edward Kuo 手作黏土風角色" /></span>
                 <span class="team-card__meta"><b>Edward Kuo</b><small>共同創辦人暨執行長</small></span>
               </button>
               <button class="team-card" type="button" aria-pressed="false" aria-controls="team-detail"
@@ -1805,16 +1742,16 @@
                 data-edu="輔仁大學經濟系"
                 data-exp="博報堂集團 ACE 資深行銷總監、電通 Isobar 行銷總監、格治傳播集團公關長">
                 <span class="team-card__number">03</span>
-                <span class="team-card__portrait"><img src="kate-chen.webp" width="720" height="1080" loading="lazy" alt="Kate Chen 手作黏土風角色" /></span>
+                <span class="team-card__portrait"><img src="assets/team/kate-chen.webp" width="720" height="1080" loading="lazy" alt="Kate Chen 手作黏土風角色" /></span>
                 <span class="team-card__meta"><b>Kate Chen</b><small>資深行銷總監</small></span>
               </button>
               <button class="team-card" type="button" aria-pressed="false" aria-controls="team-detail"
                 data-name="黃泫閔" data-en="Jason Huang" data-role="策略夥伴負責人"
                 data-bio="負責策略夥伴合作與關係推進。"
-                data-edu=" Master of Marketing in Queensland University of Technology"
-                data-exp=" Advanced sales in Insyde Software, section manager in ST Micro">
+                data-edu="資料待補"
+                data-exp="資料待補">
                 <span class="team-card__number">04</span>
-                <span class="team-card__portrait"><img src="jason-huang.webp" width="720" height="1080" loading="lazy" alt="Jason Huang 手作黏土風角色" /></span>
+                <span class="team-card__portrait"><img src="assets/team/jason-huang.webp" width="720" height="1080" loading="lazy" alt="Jason Huang 手作黏土風角色" /></span>
                 <span class="team-card__meta"><b>Jason Huang</b><small>策略夥伴負責人</small></span>
               </button>
               <button class="team-card" type="button" aria-pressed="false" aria-controls="team-detail"
@@ -1823,7 +1760,7 @@
                 data-edu="國立清華大學科技管理研究所"
                 data-exp="LINE Taiwan Data and Operation Intern；禮來商業競賽、新竹政策黑客松全國第一名">
                 <span class="team-card__number">05</span>
-                <span class="team-card__portrait"><img src="ellis-wu.webp" width="720" height="1080" loading="lazy" alt="Ellis Wu 手作黏土風角色" /></span>
+                <span class="team-card__portrait"><img src="assets/team/ellis-wu.webp" width="720" height="1080" loading="lazy" alt="Ellis Wu 手作黏土風角色" /></span>
                 <span class="team-card__meta"><b>Ellis Wu</b><small>商業策略經理</small></span>
               </button>
             </div>
@@ -1835,10 +1772,14 @@
               </div>
               <p class="team-detail__zh" id="team-detail-zh">洪子峰</p>
               <h3 id="team-detail-name">Morris Hung</h3>
-              <p class="team-detail__role" id="team-detail-role">共同創辦人暨董事長</p>
-              <p class="team-detail__bio" id="team-detail-bio">負責產業策略、資源整合、產學合作與市場商業化規劃。</p>
+              <p class="team-detail__role" id="team-detail-role">Co-founder &amp; Chairman｜共同創辦人暨董事長</p>
+              <p class="team-detail__bio" id="team-detail-bio">Morris 擁有跨國半導體產業、企業管理及創業經驗，曾任台灣東芝電子處長、台灣英飛凌資深經理，金寶集團董事長特助，並具國立臺北科技大學 EMBA 背景。
+
+2023 年共同創立 ProfitRiver（潤江有限公司），累積企業營運與跨產業經營經驗。
+
+作為 EDMOR 共同創辦人暨董事長，Morris 聚焦於企業長期策略、公司治理、資本規劃及策略合作，致力於整合技術與產業資源，推動 AI 技術商業化及跨產業應用。</p>
               <dl>
-                <div><dt>EDUCATION</dt><dd id="team-detail-edu">國立臺北科技大學經營管理研究所（EMBA）</dd></div>
+                <div><dt>EDUCATION</dt><dd id="team-detail-edu">國立臺北科技大學 EMBA</dd></div>
                 <div><dt>EXPERIENCE</dt><dd id="team-detail-exp">台灣東芝電子處長、台灣英飛凌資深經理、金寶集團董事長特助</dd></div>
               </dl>
             </article>
@@ -1897,7 +1838,7 @@
     <footer class="site-footer">
       <div class="container footer-wrap">
         <div class="footer-brand">
-          <img src=" edmor-mark.png" alt="" />
+          <img src="assets/edmor-mark.png" alt="" />
           <div>
             <strong>EDMOR Technology Co., Ltd.</strong>
             <span>艾德摩爾科技股份有限公司</span>

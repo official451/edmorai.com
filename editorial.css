@@ -1,0 +1,483 @@
+:root {
+  --void: #0a0d0f;
+  --void-soft: #12171a;
+  --electric: #4d9fce;
+  --electric-soft: #a8d2e8;
+  --acid: #f1efe8;
+  --ink: #0a0d0f;
+  --ink-soft: #606a70;
+  --navy: #0a0d0f;
+  --navy-2: #12171a;
+  --blue: #4d9fce;
+  --cyan: #4d9fce;
+  --sky: #a8d2e8;
+  --ice: #dfe9ee;
+  --paper: #fafaf7;
+  --mist: #f1efe8;
+  --line: rgba(10, 13, 15, 0.18);
+  --gold: #4d9fce;
+  --radius: 0.2rem;
+  --shadow: none;
+}
+
+body {
+  color: var(--ink);
+  background: var(--mist);
+  font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+}
+
+h1,
+h2,
+.team-detail h3,
+.contact-copy h2,
+.story-step h3 {
+  font-family: "Noto Serif TC", "Songti TC", PMingLiU, serif;
+}
+
+.intro-loader {
+  color: #fafaf7;
+  background: #0a0d0f;
+}
+
+.intro-loader::before,
+.intro-loader__track {
+  border-color: rgba(250, 250, 247, 0.16);
+  background: rgba(250, 250, 247, 0.16);
+}
+
+.intro-loader__inner img {
+  filter: none;
+}
+
+.intro-loader__track i,
+.scroll-progress i {
+  background: var(--electric);
+  box-shadow: none;
+}
+
+.cursor-ring {
+  border-color: rgba(77, 159, 206, 0.82);
+}
+
+body.cursor-hover .cursor-ring {
+  border-color: rgba(77, 159, 206, 0.4);
+  background: rgba(77, 159, 206, 0.16);
+}
+
+.site-header,
+.site-header.is-scrolled {
+  color: #fafaf7;
+  background: rgba(10, 13, 15, 0.9);
+  box-shadow: none;
+  backdrop-filter: blur(18px);
+}
+
+.site-nav a::after {
+  height: 1px;
+  background: var(--electric);
+}
+
+.nav-cta {
+  border-radius: 0;
+}
+
+.site-nav .nav-cta:hover,
+.site-nav .nav-cta:focus-visible {
+  color: var(--ink);
+  border-color: #fafaf7;
+  background: #fafaf7;
+}
+
+.hero {
+  background: #0a0d0f;
+}
+
+.hero::before {
+  background-image:
+    linear-gradient(rgba(250, 250, 247, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(250, 250, 247, 0.055) 1px, transparent 1px);
+  background-size: 7rem 7rem;
+  opacity: 0.38;
+}
+
+.hero::after {
+  right: -20rem;
+  bottom: -28rem;
+  width: 54rem;
+  height: 54rem;
+  border-color: rgba(77, 159, 206, 0.17);
+  box-shadow: 0 0 0 8rem rgba(77, 159, 206, 0.018), 0 0 0 16rem rgba(77, 159, 206, 0.012);
+}
+
+.hero h1 {
+  font-weight: 600;
+  letter-spacing: -0.065em;
+}
+
+.hero h1 em {
+  color: var(--electric);
+  background: none;
+  -webkit-text-fill-color: currentColor;
+}
+
+.hero-lede {
+  color: rgba(250, 250, 247, 0.66);
+}
+
+.button,
+.field-label {
+  border-radius: 0;
+}
+
+.button-primary {
+  color: var(--ink);
+  background: var(--electric);
+  box-shadow: none;
+}
+
+.button-primary:hover,
+.button-primary:focus-visible {
+  color: var(--ink);
+  background: #fafaf7;
+}
+
+.context-field,
+.context-field::before,
+.context-field::after,
+.field-core {
+  border-color: rgba(168, 210, 232, 0.2);
+  box-shadow: none;
+}
+
+.field-core {
+  background: rgba(10, 13, 15, 0.86);
+}
+
+.field-label {
+  border-color: rgba(250, 250, 247, 0.18);
+  background: rgba(10, 13, 15, 0.86);
+  box-shadow: none;
+}
+
+.field-label::before {
+  box-shadow: none;
+}
+
+.field-output {
+  border-left-width: 1px;
+  background: rgba(77, 159, 206, 0.14);
+}
+
+@keyframes core-breathe {
+  50% { transform: translate(-50%, -50%) scale(1.045); border-color: rgba(168, 210, 232, 0.6); box-shadow: 0 0 0 1rem rgba(77, 159, 206, 0.03); }
+}
+
+.signal-story {
+  background: #0a0d0f;
+}
+
+.signal-story__sticky::before {
+  opacity: 0.42;
+}
+
+.signal-window {
+  box-shadow: none;
+}
+
+.signal-window::before,
+.signal-window::after,
+.signal-orbit {
+  border-color: rgba(168, 210, 232, 0.18);
+  box-shadow: none;
+}
+
+.philosophy,
+.capabilities {
+  background: #f1efe8;
+}
+
+.eyebrow {
+  color: #17658e;
+}
+
+.section-head h2,
+.split-copy h2,
+.contact-copy h2 {
+  font-weight: 600;
+  letter-spacing: -0.055em;
+}
+
+.comparison::before {
+  display: none;
+}
+
+.compare-card,
+.compare-card:first-child,
+.compare-card:last-child {
+  width: 100%;
+  margin-left: 0;
+  border-radius: 0;
+  border-color: var(--line);
+  background: transparent;
+  box-shadow: none;
+}
+
+.compare-card:last-child {
+  border-color: #17658e;
+}
+
+.principle-line span {
+  border-radius: 0;
+  background: #17658e;
+}
+
+.engine {
+  background: #0a0d0f;
+}
+
+.engine::before {
+  border-color: rgba(168, 210, 232, 0.09);
+  box-shadow: none;
+}
+
+.engine-flow {
+  gap: 0;
+  border-top: 1px solid rgba(250, 250, 247, 0.18);
+  border-bottom: 1px solid rgba(250, 250, 247, 0.18);
+}
+
+.engine-flow::before {
+  display: none;
+}
+
+.engine-card {
+  min-height: 24rem;
+  border-width: 0 1px 0 0;
+  border-radius: 0;
+  background: transparent;
+  backdrop-filter: none;
+}
+
+.engine-card:first-child {
+  border-left: 1px solid rgba(250, 250, 247, 0.18);
+}
+
+.engine-card:hover {
+  border-color: rgba(250, 250, 247, 0.32);
+  background: rgba(77, 159, 206, 0.09);
+  transform: translateY(-0.25rem);
+}
+
+.engine-number,
+.engine-tag {
+  border-radius: 0;
+}
+
+.capability-grid {
+  gap: 0;
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+}
+
+.capability-card {
+  min-height: 18rem;
+  border-width: 0 1px 1px 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.capability-card:hover {
+  color: #0a0d0f;
+  border-color: var(--line);
+  background: #dfe9ee;
+  transform: translateY(-0.2rem);
+  box-shadow: none;
+}
+
+.advantages {
+  color: #0a0d0f;
+  background: #dfe9ee;
+}
+
+.advantages .section-head > p,
+.advantage-card p {
+  color: #526067;
+}
+
+.advantage-grid {
+  gap: 0;
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+}
+
+.advantage-card {
+  border-width: 0 1px 1px 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.advantage-card:hover {
+  color: #0a0d0f;
+  background: rgba(250, 250, 247, 0.52);
+  transform: translateY(-0.2rem);
+}
+
+.team {
+  color: #0a0d0f;
+  background: #fafaf7;
+}
+
+.team-marquee {
+  color: rgba(10, 13, 15, 0.035);
+  font-family: "Noto Serif TC", "Songti TC", PMingLiU, serif;
+}
+
+.team-head .eyebrow {
+  color: #17658e;
+}
+
+.team-head > p:last-child {
+  color: #606a70;
+}
+
+.team-rail {
+  min-height: 43rem;
+  border-color: var(--line);
+}
+
+.team-card {
+  color: #0a0d0f;
+  border-color: var(--line);
+  background: #f1efe8;
+}
+
+.team-card:nth-child(even) {
+  background: #e7ecee;
+}
+
+.team-card::before {
+  display: none;
+}
+
+.team-card:hover,
+.team-card:focus-visible,
+.team-card.is-active {
+  background: #dfe9ee;
+}
+
+.team-card__portrait img,
+.team-card:hover .team-card__portrait img,
+.team-card:focus-visible .team-card__portrait img,
+.team-card.is-active .team-card__portrait img {
+  filter: none;
+}
+
+.team-card__meta small {
+  color: #606a70;
+}
+
+.team-detail {
+  min-height: 43rem;
+  border: 1px solid var(--line);
+  color: #0a0d0f;
+  background: #fafaf7;
+}
+
+.team-detail__top,
+.team-detail dt {
+  color: #606a70;
+}
+
+.team-detail__zh,
+.team-detail__glyph,
+.team-detail__role {
+  color: #17658e;
+}
+
+.team-detail__bio {
+  margin-top: 1.4rem;
+  padding-top: 1.25rem;
+  border-color: var(--line);
+  color: #30383c;
+  font-size: 0.9rem;
+  line-height: 1.85;
+  white-space: pre-line;
+}
+
+.team-detail dl {
+  margin-top: 1.35rem;
+}
+
+.team-detail dd {
+  color: #606a70;
+}
+
+.about {
+  color: var(--ink);
+  background: #dfe9ee;
+}
+
+.about::before {
+  border-color: rgba(10, 13, 15, 0.08);
+  box-shadow: 0 0 0 7rem rgba(10, 13, 15, 0.015);
+}
+
+.about .section-head h2,
+.about .belief-card h3 {
+  color: var(--ink);
+}
+
+.about .section-head > p,
+.about .belief-card p {
+  color: #46535a;
+}
+
+.about .belief-card {
+  border-color: rgba(10, 13, 15, 0.16);
+  background: rgba(250, 250, 247, 0.22);
+}
+
+.about .belief-card span {
+  color: #17658e;
+}
+
+.about-panel,
+.about-card,
+.vision-card,
+.mission-card {
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.contact {
+  background: #0a0d0f;
+}
+
+.contact .button,
+.contact-link,
+.contact a {
+  border-radius: 0;
+}
+
+@media (max-width: 1100px) {
+  .team-rail,
+  .team-detail {
+    min-height: 38rem;
+  }
+}
+
+@media (max-width: 700px) {
+  .team-card {
+    border-color: var(--line);
+  }
+
+  .team-detail {
+    min-height: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

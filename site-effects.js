@@ -238,7 +238,13 @@
     if (appLabel) appLabel.textContent = copy.label;
     if (appTitle) appTitle.textContent = copy.title;
     if (appDescription) appDescription.textContent = copy.description;
-    if (userInitiated) appTabs[activeApp]?.scrollIntoView({ behavior: "smooth", block: "nearest", inline: "center" });
+    if (userInitiated) {
+      const activeTab = appTabs[activeApp];
+      const tabRail = activeTab?.parentElement;
+      if (activeTab && tabRail) {
+        tabRail.scrollLeft = activeTab.offsetLeft - (tabRail.clientWidth - activeTab.clientWidth) / 2;
+      }
+    }
   };
 
   appTabs.forEach((tab) => {
@@ -324,7 +330,8 @@
     window.setTimeout(() => teamDetail.classList.remove("is-changing"), 450);
 
     if (shouldScroll && window.innerWidth <= 700) {
-      card.scrollIntoView({ behavior: "smooth", block: "nearest", inline: "center" });
+      const rail = card.parentElement;
+      if (rail) rail.scrollLeft = card.offsetLeft - (rail.clientWidth - card.clientWidth) / 2;
     }
   };
 
