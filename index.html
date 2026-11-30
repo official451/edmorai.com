@@ -1074,28 +1074,32 @@
         color: rgba(255, 255, 255, 0.62);
       }
 
+      /* 學歷與經歷區塊：全黑文字 */
       .team-detail__meta {
         display: grid;
         gap: 1rem;
         margin-top: 1.5rem;
-        padding-top: 1.5rem;
-        border-top: 1px solid rgba(255, 255, 255, 0.14);
+        padding: 1.25rem 1.35rem;
+        border-radius: 1rem;
+        background: #f4f8fa;
+        color: #000000;
       }
 
       .team-detail__meta-label {
         display: block;
         margin-bottom: 0.25rem;
-        color: var(--sky);
-        font-size: 0.72rem;
-        font-weight: 700;
+        color: #000000;
+        font-size: 0.75rem;
+        font-weight: 800;
         letter-spacing: 0.12em;
         text-transform: uppercase;
       }
 
       .team-detail__meta p {
         margin: 0;
-        color: rgba(255, 255, 255, 0.85);
-        font-size: 0.94rem;
+        color: #000000;
+        font-size: 0.95rem;
+        font-weight: 500;
         line-height: 1.65;
       }
 
@@ -1753,8 +1757,8 @@
                 data-en="Morris Hung"
                 data-role="Co-founder &amp; Chairman｜共同創辦人暨董事長"
                 data-bio="Morris 擁有跨國半導體產業、企業管理及創業經驗，曾任台灣東芝電子處長、台灣英飛凌資深經理，金寶集團董事長特助，並具國立臺北科技大學 EMBA 背景。&#10;&#10;2023 年共同創立 ProfitRiver（潤江有限公司），累積企業營運與跨產業經營經驗。&#10;&#10;作為 EDMOR 共同創辦人暨董事長，Morris 聚焦於企業長期策略、公司治理、資本規劃及策略合作，致力於整合技術與產業資源，推動 AI 技術商業化及跨產業應用。"
-                data-edu="國立臺北科技大學 EMBA"
-                data-exp="台灣東芝電子處長、台灣英飛凌資深經理、金寶集團董事長特助"
+                data-edu=""
+                data-exp=""
               >
                 <span class="team-card__number">01</span>
                 <span class="team-card__portrait">
@@ -1813,8 +1817,8 @@
                 data-en="Jason Huang"
                 data-role="策略夥伴負責人"
                 data-bio="負責策略夥伴合作與關係推進。"
-                data-edu=""
-                data-exp=""
+                data-edu="相關學歷背景（可依實際資料更新）"
+                data-exp="跨產業策略夥伴拓展、資源整合與商務合作推進"
               >
                 <span class="team-card__number">04</span>
                 <span class="team-card__portrait">
@@ -1858,7 +1862,7 @@
 
 作為 EDMOR 共同創辦人暨董事長，Morris 聚焦於企業長期策略、公司治理、資本規劃及策略合作，致力於整合技術與產業資源，推動 AI 技術商業化及跨產業應用。</p>
 
-              <div class="team-detail__meta">
+              <div class="team-detail__meta" id="team-detail-meta">
                 <div id="team-detail-edu-wrap">
                   <span class="team-detail__meta-label">EDUCATION / 學歷</span>
                   <p id="team-detail-edu"></p>
@@ -2002,6 +2006,7 @@
       const detailName = document.querySelector("#team-detail-name");
       const detailRole = document.querySelector("#team-detail-role");
       const detailBio = document.querySelector("#team-detail-bio");
+      const detailMeta = document.querySelector("#team-detail-meta");
       const detailEduWrap = document.querySelector("#team-detail-edu-wrap");
       const detailEdu = document.querySelector("#team-detail-edu");
       const detailExpWrap = document.querySelector("#team-detail-exp-wrap");
@@ -2034,6 +2039,10 @@
         if (detailExpWrap && detailExp) {
           detailExp.textContent = exp;
           detailExpWrap.hidden = !exp;
+        }
+
+        if (detailMeta) {
+          detailMeta.hidden = !edu && !exp;
         }
       };
 
