@@ -1074,6 +1074,31 @@
         color: rgba(255, 255, 255, 0.62);
       }
 
+      .team-detail__meta {
+        display: grid;
+        gap: 1rem;
+        margin-top: 1.5rem;
+        padding-top: 1.5rem;
+        border-top: 1px solid rgba(255, 255, 255, 0.14);
+      }
+
+      .team-detail__meta-label {
+        display: block;
+        margin-bottom: 0.25rem;
+        color: var(--sky);
+        font-size: 0.72rem;
+        font-weight: 700;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+
+      .team-detail__meta p {
+        margin: 0;
+        color: rgba(255, 255, 255, 0.85);
+        font-size: 0.94rem;
+        line-height: 1.65;
+      }
+
       .contact {
         background: var(--paper);
       }
@@ -1718,54 +1743,110 @@
 
           <div class="team-layout">
             <div class="team-rail reveal" role="group" aria-label="EDMOR 團隊成員">
-              <button class="team-card is-active" type="button" aria-pressed="true" aria-controls="team-detail"
-                data-name="洪子峰" data-en="Morris Hung" data-role="Co-founder &amp; Chairman｜共同創辦人暨董事長"
+              <button
+                class="team-card is-active"
+                type="button"
+                aria-pressed="true"
+                aria-controls="team-detail"
+                data-num="01"
+                data-name="洪子峰"
+                data-en="Morris Hung"
+                data-role="Co-founder &amp; Chairman｜共同創辦人暨董事長"
                 data-bio="Morris 擁有跨國半導體產業、企業管理及創業經驗，曾任台灣東芝電子處長、台灣英飛凌資深經理，金寶集團董事長特助，並具國立臺北科技大學 EMBA 背景。&#10;&#10;2023 年共同創立 ProfitRiver（潤江有限公司），累積企業營運與跨產業經營經驗。&#10;&#10;作為 EDMOR 共同創辦人暨董事長，Morris 聚焦於企業長期策略、公司治理、資本規劃及策略合作，致力於整合技術與產業資源，推動 AI 技術商業化及跨產業應用。"
                 data-edu="國立臺北科技大學 EMBA"
-                data-exp="台灣東芝電子處長、台灣英飛凌資深經理、金寶集團董事長特助">
+                data-exp="台灣東芝電子處長、台灣英飛凌資深經理、金寶集團董事長特助"
+              >
                 <span class="team-card__number">01</span>
-                <span class="team-card__portrait"><img src="morris-hung.webp" width="720" height="1080" loading="lazy" alt="Morris Hung 手作黏土風角色" /></span>
+                <span class="team-card__portrait">
+                  <img src="morris-hung.webp" width="720" height="1080" loading="lazy" alt="Morris Hung 手作黏土風角色" />
+                </span>
                 <span class="team-card__meta"><b>Morris Hung</b><small>共同創辦人暨董事長</small></span>
               </button>
-              <button class="team-card" type="button" aria-pressed="false" aria-controls="team-detail"
-                data-name="郭承翰" data-en="Edward Kuo" data-role="Co-founder &amp; CEO｜共同創辦人暨執行長"
+
+              <button
+                class="team-card"
+                type="button"
+                aria-pressed="false"
+                aria-controls="team-detail"
+                data-num="02"
+                data-name="郭承翰"
+                data-en="Edward Kuo"
+                data-role="Co-founder &amp; CEO｜共同創辦人暨執行長"
                 data-bio="Edward 擁有逾十年的跨國半導體產業、國際市場行銷及商業發展經驗，曾任台灣東芝電子及台灣英飛凌資深經理，並於日本東芝總公司擔任市場行銷部經理兩年負責全球市場策略，具備海外工作經驗與全球化商業視野。&#10;&#10;2023 年共同創立 ProfitRiver（潤江有限公司），累積企業經營、產品開發與商業模式建構經驗。&#10;&#10;作為 EDMOR 共同創辦人暨執行長，Edward 主導企業發展策略、產品願景、商業模式與組織發展，致力於將 AI 技術轉化為具有實際市場價值與規模化潛力的產品及事業。"
+                data-edu=""
+                data-exp=""
+              >
                 <span class="team-card__number">02</span>
-                <span class="team-card__portrait"><img src="edward-kuo.webp" width="720" height="1080" loading="lazy" alt="Edward Kuo 手作黏土風角色" /></span>
+                <span class="team-card__portrait">
+                  <img src="edward-kuo.webp" width="720" height="1080" loading="lazy" alt="Edward Kuo 手作黏土風角色" />
+                </span>
                 <span class="team-card__meta"><b>Edward Kuo</b><small>共同創辦人暨執行長</small></span>
               </button>
-              <button class="team-card" type="button" aria-pressed="false" aria-controls="team-detail"
-                data-name="陳璽臣" data-en="Kate Chen" data-role="資深行銷總監"
+
+              <button
+                class="team-card"
+                type="button"
+                aria-pressed="false"
+                aria-controls="team-detail"
+                data-num="03"
+                data-name="陳璽臣"
+                data-en="Kate Chen"
+                data-role="資深行銷總監"
                 data-bio="負責品牌定位、整合行銷、產品上市與社群推廣。"
                 data-edu="輔仁大學經濟系"
-                data-exp="博報堂集團 ACE 資深行銷總監、電通 Isobar 行銷總監、格治傳播集團公關長">
+                data-exp="博報堂集團 ACE 資深行銷總監、電通 Isobar 行銷總監、格治傳播集團公關長"
+              >
                 <span class="team-card__number">03</span>
-                <span class="team-card__portrait"><img src="kate-chen.webp" width="720" height="1080" loading="lazy" alt="Kate Chen 手作黏土風角色" /></span>
+                <span class="team-card__portrait">
+                  <img src="kate-chen.webp" width="720" height="1080" loading="lazy" alt="Kate Chen 手作黏土風角色" />
+                </span>
                 <span class="team-card__meta"><b>Kate Chen</b><small>資深行銷總監</small></span>
               </button>
-              <button class="team-card" type="button" aria-pressed="false" aria-controls="team-detail"
-                data-name="黃泫閔" data-en="Jason Huang" data-role="策略夥伴負責人"
+
+              <button
+                class="team-card"
+                type="button"
+                aria-pressed="false"
+                aria-controls="team-detail"
+                data-num="04"
+                data-name="黃泫閔"
+                data-en="Jason Huang"
+                data-role="策略夥伴負責人"
                 data-bio="負責策略夥伴合作與關係推進。"
                 data-edu=""
-                data-exp="">
+                data-exp=""
+              >
                 <span class="team-card__number">04</span>
-                <span class="team-card__portrait"><img src="jason-huang.webp" width="720" height="1080" loading="lazy" alt="Jason Huang 手作黏土風角色" /></span>
+                <span class="team-card__portrait">
+                  <img src="jason-huang.webp" width="720" height="1080" loading="lazy" alt="Jason Huang 手作黏土風角色" />
+                </span>
                 <span class="team-card__meta"><b>Jason Huang</b><small>策略夥伴負責人</small></span>
               </button>
-              <button class="team-card" type="button" aria-pressed="false" aria-controls="team-detail"
-                data-name="吳賢政" data-en="Ellis Wu" data-role="商業策略經理"
+
+              <button
+                class="team-card"
+                type="button"
+                aria-pressed="false"
+                aria-controls="team-detail"
+                data-num="05"
+                data-name="吳賢政"
+                data-en="Ellis Wu"
+                data-role="商業策略經理"
                 data-bio="負責使用者研究、產品與商業模式規劃、GA4 指標及市場驗證。"
                 data-edu="國立清華大學科技管理研究所"
-                data-exp="LINE Taiwan Data and Operation Intern；禮來商業競賽、新竹政策黑客松全國第一名">
+                data-exp="LINE Taiwan Data and Operation Intern；禮來商業競賽、新竹政策黑客松全國第一名"
+              >
                 <span class="team-card__number">05</span>
-                <span class="team-card__portrait"><img src="ellis-wu.webp" width="720" height="1080" loading="lazy" alt="Ellis Wu 手作黏土風角色" /></span>
+                <span class="team-card__portrait">
+                  <img src="ellis-wu.webp" width="720" height="1080" loading="lazy" alt="Ellis Wu 手作黏土風角色" />
+                </span>
                 <span class="team-card__meta"><b>Ellis Wu</b><small>商業策略經理</small></span>
               </button>
             </div>
 
             <article class="team-detail reveal" id="team-detail" aria-live="polite">
               <div class="team-detail__top">
-                <span>SELECTED MEMBER / 01</span>
+                <span id="team-detail-num">SELECTED MEMBER / 01</span>
                 <span class="team-detail__glyph" aria-hidden="true">✦</span>
               </div>
               <p class="team-detail__zh" id="team-detail-zh">洪子峰</p>
@@ -1777,6 +1858,16 @@
 
 作為 EDMOR 共同創辦人暨董事長，Morris 聚焦於企業長期策略、公司治理、資本規劃及策略合作，致力於整合技術與產業資源，推動 AI 技術商業化及跨產業應用。</p>
 
+              <div class="team-detail__meta">
+                <div id="team-detail-edu-wrap">
+                  <span class="team-detail__meta-label">EDUCATION / 學歷</span>
+                  <p id="team-detail-edu"></p>
+                </div>
+                <div id="team-detail-exp-wrap">
+                  <span class="team-detail__meta-label">EXPERIENCE / 經歷</span>
+                  <p id="team-detail-exp"></p>
+                </div>
+              </div>
             </article>
           </div>
         </div>
@@ -1904,6 +1995,54 @@
       );
 
       observedSections.forEach((section) => sectionObserver.observe(section));
+
+      const teamCards = [...document.querySelectorAll(".team-card")];
+      const detailNum = document.querySelector("#team-detail-num");
+      const detailZh = document.querySelector("#team-detail-zh");
+      const detailName = document.querySelector("#team-detail-name");
+      const detailRole = document.querySelector("#team-detail-role");
+      const detailBio = document.querySelector("#team-detail-bio");
+      const detailEduWrap = document.querySelector("#team-detail-edu-wrap");
+      const detailEdu = document.querySelector("#team-detail-edu");
+      const detailExpWrap = document.querySelector("#team-detail-exp-wrap");
+      const detailExp = document.querySelector("#team-detail-exp");
+
+      const renderTeamMember = (card) => {
+        if (!card) return;
+
+        teamCards.forEach((item) => {
+          const isSelected = item === card;
+          item.classList.toggle("is-active", isSelected);
+          item.setAttribute("aria-pressed", String(isSelected));
+        });
+
+        const num = card.dataset.num || card.querySelector(".team-card__number")?.textContent?.trim() || "01";
+        if (detailNum) detailNum.textContent = `SELECTED MEMBER / ${num}`;
+        if (detailZh) detailZh.textContent = card.dataset.name || "";
+        if (detailName) detailName.textContent = card.dataset.en || "";
+        if (detailRole) detailRole.textContent = card.dataset.role || "";
+        if (detailBio) detailBio.textContent = card.dataset.bio || "";
+
+        const edu = (card.dataset.edu || "").trim();
+        const exp = (card.dataset.exp || "").trim();
+
+        if (detailEduWrap && detailEdu) {
+          detailEdu.textContent = edu;
+          detailEduWrap.hidden = !edu;
+        }
+
+        if (detailExpWrap && detailExp) {
+          detailExp.textContent = exp;
+          detailExpWrap.hidden = !exp;
+        }
+      };
+
+      teamCards.forEach((card) => {
+        card.addEventListener("click", () => renderTeamMember(card));
+      });
+
+      renderTeamMember(document.querySelector(".team-card.is-active") || teamCards[0]);
+
       document.querySelector("#year").textContent = new Date().getFullYear();
     </script>
     <script src="site-effects.js"></script>
