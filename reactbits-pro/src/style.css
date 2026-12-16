@@ -1,0 +1,4 @@
+/* Tailwind only for the isolated licensed component; no global preflight reset. */
+@import "tailwindcss/theme.css";
+@import "tailwindcss/utilities.css";
+@source "./components/ui";
