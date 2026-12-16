@@ -1,0 +1,41 @@
+/* EDMOR / Liquid ASCII V12 — original no-dependency preview and optional official Pro island. */
+.hero { isolation: isolate; overflow: clip; }
+.edmor-liquid-ascii {
+  position: absolute;
+  z-index: 2;
+  top: 18%;
+  right: -2.5%;
+  width: min(63%, 900px);
+  height: 75%;
+  pointer-events: none;
+  opacity: .76;
+  overflow: hidden;
+  mix-blend-mode: screen;
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.55) 18%, black 36%, black 85%, transparent 100%);
+  mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.55) 18%, black 36%, black 85%, transparent 100%);
+}
+.edmor-liquid-ascii__fallback,
+.edmor-liquid-ascii__pro-root,
+.edmor-liquid-ascii__pro-root > * {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.edmor-liquid-ascii__fallback { opacity: .95; transition: opacity 700ms ease; }
+.edmor-liquid-ascii__pro-root { opacity: 0; transition: opacity 800ms ease; }
+html.edmor-liquid-ascii--pro-ready .edmor-liquid-ascii__fallback { opacity: 0; }
+html.edmor-liquid-ascii--pro-ready .edmor-liquid-ascii__pro-root { opacity: .9; }
+/* The previous hero type shader stays legible and on top. */
+.hero .hero-inner, .hero .hero-bottom { position: relative; z-index: 4; }
+.hero::before { z-index: 1; }
+@media (max-width: 900px) {
+  .edmor-liquid-ascii { width: 86%; top: 23%; right: -16%; height: 68%; opacity: .56; }
+}
+@media (max-width: 600px) {
+  .edmor-liquid-ascii { width: 112%; height: 62%; top: 30%; right: -37%; opacity: .48; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .edmor-liquid-ascii__fallback, .edmor-liquid-ascii__pro-root { transition: none; }
+}

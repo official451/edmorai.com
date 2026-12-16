@@ -1,0 +1,46 @@
+/* EDMOR / Hero text Strands V11. The real GLSL Strands shader is masked into the words. */
+.hero h1 .hero-strands-word {
+  display: inline-block;
+  position: relative;
+  isolation: isolate;
+  vertical-align: baseline;
+  font-style: normal;
+  white-space: nowrap;
+  color: #b7dced;
+  -webkit-font-smoothing: antialiased;
+}
+.hero .hero-strands-word .hero-word-label {
+  position: relative;
+  display: inline;
+  z-index: 1;
+  background-image: linear-gradient(110deg,
+    #dae8f0 0%, #94cbe6 29%, #e4f2fa 43%, #0092da 56%, #cce7f3 73%, #f3f6f9 100%);
+  background-size: 240% 100%;
+  background-position: 0% 50%;
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  animation: edm-hero-type-fallback 12s ease-in-out infinite alternate;
+}
+.hero .hero-strands-word .hero-strands-ink {
+  position: absolute;
+  z-index: 2;
+  display: block;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  pointer-events: none;
+  mix-blend-mode: screen;
+  transition: opacity 800ms ease;
+}
+.hero .hero-strands-word.is-shader-ready .hero-strands-ink { opacity: .92; }
+@keyframes edm-hero-type-fallback {
+  from { background-position: 0% 50%; }
+  to   { background-position: 100% 50%; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .hero .hero-strands-word .hero-word-label { animation: none; background-position: 40% 50%; }
+  .hero .hero-strands-word .hero-strands-ink { transition: none; }
+}

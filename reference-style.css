@@ -1,0 +1,385 @@
+/* EDMOR Reference-Driven Edition | cinematic black, editorial composition, precise blue. */
+:root { --black: #050505; --surface:#101010; --blue:#0092da; --blue-deep:#0066aa; --blue-light:#94cbe6; }
+body { background: #050505; }
+.site-header { border-bottom: 1px solid rgba(255,255,255,.08); }
+.site-header:not(.is-scrolled) { border-bottom-color: transparent; }
+.nav-container { align-items:center; }
+.site-nav a { font-size: .73rem; text-transform: uppercase; letter-spacing: .085em; }
+.hero { position: relative; min-height: 100svh; }
+.hero::before { position:absolute; content:''; inset:0; background: radial-gradient(ellipse 46% 60% at 77% 45%,rgba(0,76,120,.12),transparent 70%),linear-gradient(90deg,#050505 0%,rgba(5,5,5,.88) 30%,rgba(5,5,5,.16) 72%,#050505 100%); z-index: 1; pointer-events:none; }
+.hero-heading { z-index: 2; }
+.hero h1 { max-width:12ch; font-weight:500; font-size:clamp(3.8rem,8.75vw,10.75rem); line-height:.94; letter-spacing:-.082em; }
+.hero h1 .hero-first { display:block; color:#f4f4f4; }
+.hero h1 .hero-line { display:block; }
+.hero h1 em { color:#f4f4f4; }
+.hero-art-caption { display:flex; gap:1.25rem; position:absolute; right:1.7vw; top:-5vw; font-size:.58rem; letter-spacing:.17em; color:rgba(148,203,230,.48); }
+.hero .section-index { margin-bottom:clamp(2.5rem,5vw,5rem); }
+.hero-chinese { font-size:clamp(1.05rem,1.75vw,1.7rem); font-weight:400; letter-spacing:.12em; margin-top:2rem; }
+.hero-description { padding-top:1.5rem; width:min(100%,23rem); }
+.hero-description > p { color:#aaa; }
+.hero-small { color:rgba(255,255,255,.65); }
+.hero-bottom { z-index:4; }
+.intelligence-canvas { z-index:1; }
+.story-lead h2 { font-weight:500; }
+.story-step h3 { font-weight:400; }
+.philosophy-copy h2,.engine-intro h2,.capabilities-heading h2,.application-head h2,.advantages-lead h2,.team-intro h2,.about-intro h2,.contact-main h2 { letter-spacing:-.08em; }
+.section-frame { font-weight:500; }
+.philosophy { background:#0a0a0a; }
+.engine { background:#050505; }
+.capabilities { background:#0c0c0c; }
+.advantages,.about { background:#0b0b0b; }
+/* Actual product showcase — an editorial exhibition, not SaaS cards */
+.applications { overflow:clip; background:#050505; }
+.application-head { padding-bottom:3rem; }
+.application-feature { border-top:1px solid var(--rule); padding-top:1rem; }
+.app-head { margin-bottom:3rem; font-weight:500; }
+.product-stage { display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); gap:clamp(2rem,5vw,8rem); min-height:clamp(38rem,65vw,57rem); align-items:center; }
+.product-stage__copy { padding-left:clamp(0rem,3vw,4rem); padding-bottom:clamp(2rem,7vw,7rem); }
+.product-side-label { color:var(--blue-light); font-size:.68rem; letter-spacing:.19em; }
+.product-stage__copy h3 { margin:2.7rem 0 0; font:500 clamp(5rem,12vw,14rem)/.8 var(--font-latin); letter-spacing:-.095em; }
+.product-stage__copy h3 span { color:var(--blue-light); }
+.product-stage__copy h3 i { font-style:normal; color:var(--blue); }
+.product-zh { margin:2rem 0 2.5rem; font:500 clamp(1.25rem,2vw,2rem)/1.5 var(--font-cjk); }
+.product-description { color:#aaa; max-width:22rem; font:.92rem/2.1 var(--font-cjk); }
+.product-stateline { display:flex; flex-wrap:wrap; align-items:center; gap:1rem; border-top:1px solid var(--rule); padding-top:1.3rem; margin-top:clamp(2rem,6vw,6rem); color:var(--muted); font-size:.6rem; letter-spacing:.16em; }
+.product-stage__visual { isolation:isolate; min-height:clamp(34rem,53vw,51rem); position:relative; display:grid; place-items:center; background:radial-gradient(ellipse at 50% 50%,rgba(0,102,170,.15),transparent 66%); }
+.product-stage__visual::before { position:absolute; inset:12% 2%; content:''; background:linear-gradient(105deg,transparent 30%,rgba(148,203,230,.055) 50%,transparent 70%); transform:skewY(-10deg); }
+.device { position:absolute; width:clamp(10rem,22vw,19.5rem); margin:0; border-radius:clamp(1rem,2vw,2rem); box-shadow:0 2.8rem 5rem rgba(0,0,0,.55); background:#101010; }
+.device img { width:100%; height:auto; display:block; border-radius:inherit; object-fit:contain; }
+.device--left { transform:translate(-58%,-3%) rotate(-13deg) scale(.77); opacity:.46; filter:grayscale(.45); }
+.device--right { transform:translate(59%,7%) rotate(13deg) scale(.75); opacity:.4; filter:grayscale(.5); }
+.device--active { transform:translate(0,-5%) rotate(-3deg); z-index:3; transition:transform .75s var(--ease); }
+.device--active:hover { transform:translate(0,-7%) rotate(0deg); }
+.device--active figcaption { position:absolute; left:0; top:calc(100% + 1.4rem); color:var(--blue-light); font-size:.72rem; letter-spacing:.16em; }
+.device-caption { position:absolute; bottom:0; right:0; font-size:.58rem; letter-spacing:.18em; color:#777; }
+.product-gallery-controls { display:grid; grid-template-columns: minmax(14rem,.58fr) minmax(0,1.42fr); gap:3rem; padding:1.8rem 0; border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); }
+.product-gallery-copy { padding:.55rem 0 0 clamp(0rem,3vw,4rem); }
+.product-gallery-copy > span { font-size:.72rem; color:var(--blue-light); letter-spacing:.16em; }
+.product-gallery-copy p { max-width:22rem; margin:1.2rem 0 0; font:.89rem/2 var(--font-cjk); color:#aaa; }
+.product-gallery-tabs { display:flex; gap:.2rem; overflow-x:auto; scrollbar-width:thin; scrollbar-color:#444 transparent; padding-bottom:.6rem; }
+.product-tab { flex:0 0 auto; min-width:5rem; border:0; border-bottom:1px solid transparent; padding:1rem .8rem 1.35rem; background:none; color:#777; font:.91rem var(--font-cjk); text-align:left; cursor:pointer; transition:color .25s,border-color .25s; }
+.product-tab span { display:block; font:.65rem var(--font-latin); margin-bottom:1rem; }
+.product-tab:hover,.product-tab:focus-visible,.product-tab.is-active { color:#f5f5f5; border-color:var(--blue); }
+.product-tab.is-active span { color:var(--blue-light); }
+.app-endline { display:flex; justify-content:space-between; gap:2rem; margin:clamp(5rem,8vw,9rem) var(--page-pad) 0; font-size:.65rem; letter-spacing:.16em; color:#777; }
+/* Critical: original brand asset is not recolored or distorted */
+.brand img { filter:none!important; object-fit:contain; }
+/* Restore spatial breathing room while matching cinematic frame */
+.contact-main h2 { max-width:13ch; }
+@media(max-width:1100px) {
+ .product-stage { grid-template-columns:1fr; min-height:0; gap:1.5rem; }
+ .product-stage__copy { padding-left:0; padding-bottom:0; }
+ .product-stage__copy h3 { font-size:clamp(5.5rem,15vw,10rem); }
+ .product-stage__visual { min-height:clamp(34rem,65vw,46rem); }
+ .product-gallery-controls { grid-template-columns:1fr; gap:1rem; }
+ .product-gallery-copy { padding:0; }
+}
+@media(max-width:700px) {
+ .hero::before { background:linear-gradient(180deg,#050505 0%,rgba(5,5,5,.28) 40%,#050505 94%); }
+ .hero-inner { padding-top:clamp(5.5rem,11vh,9rem); }
+ .hero-art-caption { display:none; }
+ .hero h1 { font-size:clamp(3.3rem,12.3vw,6.2rem); max-width:12ch; letter-spacing:-.08em; }
+ .hero-chinese { margin-top:1.6rem; letter-spacing:.04em; }
+ .hero-description { padding-top:1rem; }
+ .product-stage__copy h3 { font-size:clamp(5rem,18vw,7rem); }
+ .product-stage__visual { min-height:clamp(29rem,125vw,38rem); }
+ .device { width:clamp(9rem,43vw,15rem); }
+ .device--left { transform:translate(-48%,0) rotate(-13deg) scale(.73); }
+ .device--right { transform:translate(50%,8%) rotate(13deg) scale(.72); }
+ .product-gallery-tabs { margin-left:-.5rem; margin-right:-.5rem; }
+ .product-gallery-controls { padding-top:1rem; }
+ .app-endline { font-size:.55rem; }
+}
+@media(prefers-reduced-motion:reduce) {
+ .device--active { transition:none; }
+}
+/* Canvas lives above the hero surface; text remains readable through the dark sculpture. */
+.intelligence-canvas { z-index: 2; }
+/* Layer order: canvas below the readable brand narrative, transparent sections above. */
+.intelligence-canvas { z-index: 1; }
+.hero,.signal-story { position: relative; z-index: 2; background: transparent; }
+.hero-inner,.story-layout,.story-top,.story-bottom { position: relative; z-index: 3; }
+@media(max-width:360px) {
+  .story-lead h2,.philosophy-copy h2 { font-size: clamp(2.5rem,13vw,2.75rem); }
+}
+
+/* Capabilities — chapter-style editorial data ribbon (replaces the concentric rings) */
+.capability-art {
+  background: #05080c;
+  isolation: isolate;
+  border-color: rgba(148,203,230,.14);
+  min-height: 34rem;
+}
+.capability-art::before {
+  inset: 0;
+  background: linear-gradient(115deg,rgba(0,102,170,.06),transparent 60%);
+  z-index: 1;
+  pointer-events: none;
+}
+.capability-art::after {
+  position: absolute;
+  content: "";
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  background: linear-gradient(to bottom,#05080c 0%,transparent 22%,transparent 70%,#05080c 100%);
+}
+.capability-art__sculpture {
+  position: absolute;
+  inset: -7%;
+  width: 114%; height: 114%;
+  transform: translate3d(0,0,0) rotate(-5deg) scale(1.03);
+  transform-origin: 52% 50%;
+  transition: transform 1.15s cubic-bezier(.2,.8,.2,1), filter .9s ease;
+  filter: saturate(.9);
+}
+.capability-art__filaments,
+.capability-art__glow { transition: opacity 1s ease; }
+.capability-art__pulse { animation: cap-flow 8s linear infinite; }
+@keyframes cap-flow { to { stroke-dashoffset: -450; } }
+.capability-art__serial {
+  position: absolute; z-index: 4;
+  left: 1.8rem; top: 1.3rem;
+  color: rgba(148,203,230,.13);
+  font: 500 clamp(5rem,10vw,10rem)/1 var(--font-latin, sans-serif);
+  letter-spacing: -.1em;
+  transition: opacity .4s ease;
+}
+.capability-art__overline {
+  position: absolute; z-index: 4;
+  left: 1.8rem; bottom: 4.5rem;
+  font: 500 .62rem/1.4 var(--font-latin, sans-serif);
+  letter-spacing: .2em; color: rgba(245,245,245,.4);
+}
+.capability-art__label {
+  position: absolute; z-index: 4;
+  bottom: 1.5rem; left: 1.8rem;
+  font: 500 .7rem/1.4 var(--font-latin, sans-serif);
+  letter-spacing: .17em; color: #94cbe6;
+}
+.capability-art[data-capability-art="0"] .capability-art__sculpture { transform: translate3d(-2%,1%,0) rotate(-5deg) scale(1.08); }
+.capability-art[data-capability-art="1"] .capability-art__sculpture { transform: translate3d(4%,-7%,0) rotate(7deg) scale(1.18); filter: brightness(1.2); }
+.capability-art[data-capability-art="2"] .capability-art__sculpture { transform: translate3d(-10%,6%,0) rotate(-18deg) scale(1.1); }
+.capability-art[data-capability-art="3"] .capability-art__sculpture { transform: translate3d(9%,0,0) rotate(15deg) scale(1.23); filter: saturate(.65); }
+.capability-art[data-capability-art="4"] .capability-art__sculpture { transform: translate3d(0,-8%,0) rotate(-28deg) scale(1.26); filter: brightness(.8) saturate(1.25); }
+@media (max-width: 700px) {
+  .capability-art { min-height: 21rem; }
+  .capability-art__serial { font-size: 6rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .capability-art__pulse { animation: none; }
+  .capability-art__sculpture { transition: none; }
+}
+
+/* ============================================================================
+   TailU brand takeover / exact corporate-mark artwork / user-supplied TailU CI
+   This section smoothly changes from EDMOR black to TailU warm cream on scroll.
+   ============================================================================ */
+.applications {
+  --tailu-paper: #f8f3ea;
+  --tailu-cream: #e8d6be;
+  --tailu-cocoa: #4a3428;
+  --tailu-caramel: #c69a6a;
+  --tailu-muted: #76675e;
+  --tailu-rule: rgba(74,52,40,.17);
+  position: relative;
+  isolation: isolate;
+  background-color: #050505;
+  color: #f5f5f5;
+  transition: background-color 1000ms cubic-bezier(.22,.61,.36,1), color 900ms ease;
+}
+.applications.is-tailu-scene { background-color: var(--tailu-paper); color: var(--tailu-cocoa); }
+.applications .section-frame, .applications .application-head, .applications .application-feature,
+.applications .app-head, .applications .product-gallery-controls {
+  position: relative;
+  z-index: 2;
+}
+.applications .section-frame, .applications .application-feature, .applications .product-gallery-controls {
+  transition: border-color 800ms ease;
+}
+.applications.is-tailu-scene .section-frame,
+.applications.is-tailu-scene .application-feature,
+.applications.is-tailu-scene .product-gallery-controls { border-color: var(--tailu-rule); }
+.applications .section-frame, .applications .application-head h2, .applications .application-head h2 em,
+.applications .product-zh, .applications .app-head, .applications .app-endline,
+.applications .device-caption { transition: color 800ms ease; }
+.applications.is-tailu-scene .section-frame { color: var(--tailu-muted); }
+.applications.is-tailu-scene .application-head h2,
+.applications.is-tailu-scene .application-head h2 em,
+.applications.is-tailu-scene .product-zh { color: var(--tailu-cocoa); }
+.applications.is-tailu-scene .app-head { color: var(--tailu-muted); }
+.applications.is-tailu-scene .app-endline, .applications.is-tailu-scene .device-caption { color: #a58e7b; }
+.applications .application-head p,.applications .product-description,
+.applications .product-stateline,.applications .product-gallery-copy p,
+.applications .product-gallery-copy>span,.applications .product-side-label {
+  transition: color 800ms ease, border-color 800ms ease;
+}
+.applications.is-tailu-scene .application-head p,
+.applications.is-tailu-scene .product-description,
+.applications.is-tailu-scene .product-stateline,
+.applications.is-tailu-scene .product-gallery-copy p { color: var(--tailu-muted); }
+.applications.is-tailu-scene .product-side-label,
+.applications.is-tailu-scene .product-gallery-copy>span { color: #a97c50; }
+.applications.is-tailu-scene .product-stateline { border-color: var(--tailu-rule); }
+.applications.is-tailu-scene .product-stage__visual { background: none; }
+.applications.is-tailu-scene .product-stage__visual::before { opacity: 0; }
+.applications.is-tailu-scene .device { box-shadow: 0 2.6rem 5rem rgba(74,52,40,.19); }
+.applications.is-tailu-scene .device--left,
+.applications.is-tailu-scene .device--right { opacity: .44; filter: saturate(.68) brightness(.87); }
+.applications.is-tailu-scene .device--active figcaption { color: #a97c50; }
+.applications.is-tailu-scene .product-tab { color: #8e7a6c; }
+.applications.is-tailu-scene .product-tab:hover,
+.applications.is-tailu-scene .product-tab:focus-visible,
+.applications.is-tailu-scene .product-tab.is-active { color: var(--tailu-cocoa); border-color: var(--tailu-caramel); }
+.applications.is-tailu-scene .product-tab.is-active span { color: #a97c50; }
+/* Official TailU vector mark, two colorways: preserve proportions, no retypesetting. */
+.tailu-logo-title {
+  position: relative;
+  width: clamp(15.5rem, 31vw, 34rem);
+  max-width: 100%;
+  height: auto;
+  margin: clamp(2.2rem,4vw,4.25rem) 0 0 !important;
+  line-height: 0;
+  letter-spacing: 0;
+}
+.tailu-logo { display:block; width:100%; height:auto; object-fit:contain; transition:opacity 700ms ease; }
+.tailu-logo--warm { position:absolute; inset:0; opacity:0; }
+.applications.is-tailu-scene .tailu-logo--light { opacity:0; }
+.applications.is-tailu-scene .tailu-logo--warm { opacity:1; }
+/* Floating original TailU kaomoji. Layer beneath all interactive product UI. */
+.tailu-brand-field {
+  position: absolute;
+  z-index: 0;
+  inset: 0;
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 1100ms ease 120ms, transform 1400ms cubic-bezier(.2,.8,.2,1);
+  pointer-events:none;
+  overflow:hidden;
+}
+.applications.is-tailu-scene .tailu-brand-field { opacity:1; transform:translateY(0); }
+.tailu-emote {
+  position:absolute;
+  display:block;
+  width:clamp(6.5rem,11vw,12rem);
+  height:auto;
+  opacity:.26;
+  filter:none;
+  pointer-events:none;
+  animation:tailu-brand-drift 10s ease-in-out infinite alternate;
+}
+.tailu-emote--one { top:2%; right:4%; width:clamp(8rem,13vw,13rem); animation-delay:-2s; }
+.tailu-emote--two { top:24%; left:1.2%; width:clamp(6rem,10vw,10rem); animation-delay:-6s; opacity:.18; }
+.tailu-emote--three { top:34%; right:1.5%; width:clamp(8rem,13vw,14rem); animation-delay:-1s; opacity:.2; }
+.tailu-emote--four { top:55%; left:1.2%; animation-delay:-4s; opacity:.21; }
+.tailu-emote--five { top:76%; right:3%; animation-delay:-7s; opacity:.32; }
+.tailu-emote--six { bottom:1.5%; left:22%; animation-delay:-3s; opacity:.2; }
+@keyframes tailu-brand-drift {
+  0% { transform:translate3d(var(--tailu-dx,0px),var(--tailu-dy,0px),0) rotate(-3deg); }
+  100% { transform:translate3d(var(--tailu-dx,0px),calc(var(--tailu-dy,0px) - 16px),0) rotate(3deg); }
+}
+/* The header stays EDMOR-branded while following the section's readable colorway. */
+body.tailu-mode .site-header, body.tailu-mode .site-header.is-scrolled {
+  background:rgba(248,243,234,.95);
+  border-bottom-color:var(--tailu-rule);
+  backdrop-filter: blur(10px);
+}
+body.tailu-mode .site-nav a { color:var(--tailu-cocoa); }
+body.tailu-mode .site-nav a:hover, body.tailu-mode .site-nav a.is-active { color:#a97c50; }
+body.tailu-mode .menu-toggle span { background:var(--tailu-cocoa); }
+@media (max-width:1100px) {
+  .tailu-logo-title { width:clamp(17rem,50vw,32rem); }
+}
+@media (max-width:700px) {
+  .tailu-logo-title { width:min(80vw,21rem); margin-top:2.25rem !important; }
+  .tailu-emote--two,.tailu-emote--four,.tailu-emote--six { display:none; }
+  .tailu-emote--one { top:7%; right:-2rem; width:8rem; }
+  .tailu-emote--three { top:46%; right:-1.25rem; width:7rem; }
+  .tailu-emote--five { top:auto; bottom:8%; right:2%; width:7rem; }
+  .applications .tailu-emote { opacity:.19; }
+  body.tailu-mode .site-nav.is-open { background:var(--tailu-paper); }
+}
+@media (prefers-reduced-motion:reduce) {
+  .applications,.tailu-brand-field,.tailu-emote,.tailu-logo { animation:none !important; transition:none !important; }
+}
+/* Warm scene variables must also exist on body, because the fixed navigation
+   is outside #applications and cannot inherit variables from its descendant. */
+body.tailu-mode {
+  --tailu-paper: #f8f3ea;
+  --tailu-cocoa: #4a3428;
+  --tailu-rule: rgba(74,52,40,.17);
+}
+body.tailu-mode .brand-fallback { color: var(--tailu-cocoa); }
+body.tailu-mode .site-nav a:last-child { color: var(--tailu-cocoa); }
+body.tailu-mode .site-nav a:last-child span { color:#a97c50; }
+
+
+/* ======================================================================
+   EDMOR → TailU / seamless scroll fade (v3)
+   The old visibility toggle switched an entire section instantly when the
+   observer fired. The color now blends across an actual scrollable bridge;
+   the TailU content softly materializes as it enters the viewport.
+   ====================================================================== */
+.capabilities {
+  padding-bottom: 0;
+  background: #0c0c0c;
+}
+.capabilities-tailu-bridge {
+  position: relative;
+  height: clamp(15rem, 26vw, 26rem);
+  margin-top: clamp(3.5rem, 6.5vw, 7rem);
+  width: 100%;
+  pointer-events: none;
+  background: linear-gradient(
+    180deg,
+    #0c0c0c 0%,
+    #10100f 16%,
+    #262421 35%,
+    #676159 58%,
+    #bcb5a9 79%,
+    #e6dfd4 92%,
+    #f8f3ea 100%
+  );
+}
+/* Always keep the next section in its official TailU colorway. This removes
+   the black/cream flicker on entry and avoids any contrast mismatch. */
+#applications.applications,
+#applications.applications.is-tailu-scene {
+  background: #f8f3ea;
+  color: #4a3428;
+  transition: none;
+  --tailu-entrance: 1;
+}
+/* The progress variable is set by the existing single rAF scroll listener. */
+#applications .section-frame,
+#applications .application-head,
+#applications .application-feature {
+  opacity: var(--tailu-entrance, 1);
+  transform: translate3d(0, calc((1 - var(--tailu-entrance, 1)) * 22px), 0);
+  will-change: auto;
+}
+#applications .tailu-brand-field {
+  opacity: var(--tailu-entrance, 1);
+  transform: translate3d(0, calc((1 - var(--tailu-entrance, 1)) * 22px), 0);
+  transition: none;
+}
+#applications .tailu-logo--light { opacity: 0; }
+#applications .tailu-logo--warm { opacity: 1; }
+/* Header changes near the actual top of the warm section, not when the warm
+   area merely peeks into the bottom of the screen. */
+body.tailu-mode .site-header,
+body.tailu-mode .site-header.is-scrolled {
+  transition: background-color .65s ease, border-color .65s ease;
+}
+@media (prefers-reduced-motion: reduce) {
+  #applications .section-frame,
+  #applications .application-head,
+  #applications .application-feature,
+  #applications .tailu-brand-field {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+/* The first editorial label inherits white from the corporate section theme;
+   explicitly recolor it on the TailU paper surface for readable contrast. */
+#applications.is-tailu-scene .section-frame span:first-child { color: #4a3428; }

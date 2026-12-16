@@ -1,0 +1,48 @@
+/* EDMOR × TailU / V6 — official kaomoji rain, borderless and full-bleed */
+#applications.applications { position:relative; isolation:isolate; }
+#applications .twin-layout { z-index:3; }
+#applications .twin-copy { position:relative; z-index:5; }
+#applications .twin-art { z-index:4; pointer-events:none; }
+#applications .tailu-emote-rain {
+  position:absolute; left:0; right:0; top:0;
+  height:min(101svh, 960px); min-height:620px;
+  z-index:2; pointer-events:none; overflow:hidden;
+  background:transparent; border:0; border-radius:0;
+}
+#applications .tailu-emote-rain::after {
+  content:'';position:absolute;z-index:2;pointer-events:none;inset:0;
+  background:linear-gradient(90deg, #F8F3EA 0%, rgba(248,243,234,.94) 13%, rgba(248,243,234,.63) 29%, transparent 51%);
+}
+#applications .tailu-emote-rain__sprite {
+  position:absolute; top:var(--emote-top,50%); left:var(--emote-left,50%);
+  width:var(--emote-width,95px); height:auto;display:block;max-width:none;
+  opacity:0; transform:translate3d(0,var(--emote-start,-850px),0) rotate(var(--emote-rotate-start,-35deg)) scale(.7);
+  transform-origin:50% 50%; will-change:transform,opacity; pointer-events:none;
+  filter:drop-shadow(0 7px 13px rgba(127,95,64,.12));
+}
+#applications .tailu-emote-rain.is-visible .tailu-emote-rain__sprite {
+  animation:tailu-emote-fall var(--emote-duration,2.1s) var(--emote-delay,0s) cubic-bezier(.20,.66,.23,1) forwards;
+}
+@keyframes tailu-emote-fall {
+  0% {opacity:0;transform:translate3d(0,var(--emote-start,-850px),0) rotate(var(--emote-rotate-start,-35deg)) scale(.75)}
+  10% {opacity:var(--emote-opacity,.75)}
+  66% {opacity:var(--emote-opacity,.75);transform:translate3d(var(--emote-drift,0px),22px,0) rotate(var(--emote-rotate-end,13deg)) scale(1.03)}
+  80% {opacity:var(--emote-opacity,.75);transform:translate3d(var(--emote-drift,0px),-10px,0) rotate(var(--emote-rotate-end,13deg)) scale(.99)}
+  91% {opacity:var(--emote-opacity,.75);transform:translate3d(var(--emote-drift,0px),5px,0) rotate(var(--emote-rotate-end,13deg)) scale(1)}
+  100% {opacity:var(--emote-opacity,.75);transform:translate3d(var(--emote-drift,0px),0,0) rotate(var(--emote-rotate-end,13deg)) scale(1)}
+}
+#applications .tailu-rain-static .tailu-emote-rain__sprite {
+  opacity:var(--emote-opacity,.7);animation:none!important;
+  transform:translate3d(0,0,0) rotate(var(--emote-rotate-end,0deg)) scale(1);
+  will-change:auto;
+}
+@media(max-width:780px) {
+  #applications .tailu-emote-rain {height:min(92svh,760px);min-height:470px;top:0;}
+  #applications .tailu-emote-rain::after {
+    background:linear-gradient(180deg,rgba(248,243,234,.88) 0%,rgba(248,243,234,.65) 22%,transparent 54%);
+  }
+  #applications .twin-art {min-height:clamp(26rem,90vw,36rem);}
+}
+@media(prefers-reduced-motion:reduce) {
+ #applications .tailu-emote-rain__sprite {animation:none!important;will-change:auto;opacity:var(--emote-opacity,.7);transform:translate3d(0,0,0) rotate(var(--emote-rotate-end,0deg));}
+}

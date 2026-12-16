@@ -1,0 +1,98 @@
+/* TailU 2.5D Digital Twin / Official emote rain experience
+   Uses original TailU mark and official 12 emote PNGs. All product claims denote the proposal direction. */
+#applications.applications {
+  --tailu-paper:#F8F3EA; --tailu-ink:#4A3428; --tailu-muted:#74665A;
+  --tailu-caramel:#C69A6A; --tailu-coral:#E99A83;
+  --tailu-line:rgba(74,52,40,.16);
+  position:relative; isolation:isolate; overflow:hidden;
+  padding-bottom:clamp(5rem,10vw,9rem);
+  color:var(--tailu-ink); background:#F8F3EA;
+}
+#applications .section-frame {
+  border-color:var(--tailu-line); color:var(--tailu-muted);
+  opacity:var(--tailu-entrance,1);
+}
+#applications .section-frame span:first-child {color:var(--tailu-ink);}
+#applications::before {
+  content:''; position:absolute; pointer-events:none; z-index:0;
+  width:min(54vw,50rem); height:min(54vw,50rem);
+  border-radius:50%; right:-14rem; top:1rem;
+  background:radial-gradient(circle,rgba(232,214,190,.36),transparent 69%);
+}
+#applications .twin-layout {
+  display:grid; grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);
+  align-items:center; gap:clamp(2rem,5vw,6rem);
+  margin:clamp(4rem,7vw,8rem) var(--page-pad) clamp(5rem,8vw,9rem);
+  position:relative; z-index:1;
+  opacity:var(--tailu-entrance,1);
+  transform:translateY(calc((1 - var(--tailu-entrance,1))*25px));
+}
+#applications .twin-copy { min-width:0; padding:1rem 0; }
+#applications .twin-kicker { font-size:.68rem; letter-spacing:.18em; color:#9B7C61; font-family:var(--font-latin, sans-serif); margin:0 0 2.5rem; }
+#applications .twin-official-logo { width:clamp(13rem,26vw,26rem); max-width:85%; margin:0 0 clamp(2.8rem,4vw,5rem); }
+#applications .twin-official-logo img { display:block; width:100%; height:auto; }
+#applications .twin-headline {
+  margin:0; max-width:12ch; font-family:var(--font-cjk,system-ui); 
+  font-size:clamp(2.9rem,4.65vw,5.5rem); font-weight:600;
+  letter-spacing:-.075em; line-height:1.28; color:var(--tailu-ink);
+}
+#applications .twin-headline em { color:#B48659; font-style:normal; }
+#applications .twin-tagline { font:600 clamp(1.25rem,1.8vw,1.7rem)/1.5 var(--font-cjk,system-ui); margin:2.5rem 0 1.25rem; color:#80563B; letter-spacing:.02em; }
+#applications .twin-description { margin:0; max-width:32rem; color:var(--tailu-muted); font:400 clamp(.9rem,1.08vw,1rem)/2.05 var(--font-cjk,system-ui); }
+#applications .twin-meta { margin-top:clamp(2.5rem,4vw,4rem); padding-top:1.2rem; border-top:1px solid var(--tailu-line); display:flex; flex-wrap:wrap; gap:.7rem 1.6rem; color:#987b64; letter-spacing:.15em; font-size:.59rem; }
+
+#applications .twin-art { min-width:0; position:relative; min-height:clamp(30rem,45vw,42rem); }
+#applications .twin-art-note { position:absolute; z-index:1; bottom:1rem; right:0; margin:0; text-align:right; color:#AF9985; font:.59rem/1.4 var(--font-latin,sans-serif);letter-spacing:.13em; }
+#applications .tailu-nojs-emotes {display:flex; flex-wrap:wrap; gap:3rem; align-items:center;justify-content:center;min-height:20rem;}
+#applications .tailu-nojs-emotes img {width:clamp(4rem,7vw,8rem);height:auto;}
+
+
+#applications .twin-capability-intro {display:flex; flex-wrap:wrap; align-items:baseline; gap:2rem; justify-content:space-between; margin:0 var(--page-pad);padding:0 0 2.5rem; border-bottom:1px solid var(--tailu-line); position:relative;z-index:2;}
+#applications .twin-capability-intro>p, #applications .twin-capability-intro>span {margin:0;color:#9E8571;font:.64rem/1.6 var(--font-latin,sans-serif);letter-spacing:.14em;}
+#applications .twin-capability-intro h3 {margin:0; font:600 clamp(1.8rem,3.5vw,3.5rem)/1.3 var(--font-cjk,system-ui);letter-spacing:-.05em;flex:1; min-width:14rem;}
+#applications .twin-capabilities {margin:0 var(--page-pad);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-bottom:1px solid var(--tailu-line);position:relative;z-index:2;}
+#applications .twin-capability {position:relative;padding:2.2rem clamp(1rem,2vw,2rem) 3.4rem;min-height:19rem;border-right:1px solid var(--tailu-line);}
+#applications .twin-capability:first-child {padding-left:0;}
+#applications .twin-capability:last-child {border-right:0;}
+#applications .twin-capability__num {color:#B18D6F;font:.75rem var(--font-latin,sans-serif);}
+#applications .twin-capability h4 {margin:3rem 0 1rem; font:600 clamp(1.2rem,1.55vw,1.75rem)/1.4 var(--font-cjk,system-ui);letter-spacing:-.03em;}
+#applications .twin-capability p {margin:0;max-width:21rem; color:var(--tailu-muted);font:.85rem/1.9 var(--font-cjk,system-ui);}
+#applications .twin-capability__en {position:absolute;bottom:1.4rem;left:clamp(1rem,2vw,2rem);color:#BEA28A;font:.58rem var(--font-latin,sans-serif);letter-spacing:.14em;}
+#applications .twin-capability:first-child .twin-capability__en {left:0;}
+#applications .twin-footnote {display:flex;align-items:center;justify-content:space-between;gap:1rem;margin:4rem var(--page-pad) 0;color:#A38B77;font:.65rem/1.6 var(--font-latin,sans-serif);letter-spacing:.08em;}
+#applications .section-frame,#applications .twin-capability-intro,#applications .twin-capabilities { opacity:var(--tailu-entrance,1); }
+@media(max-width:1100px) {
+  #applications .twin-layout {grid-template-columns:1fr 1fr; gap:2rem;}
+  #applications .twin-headline {font-size:clamp(2.5rem,4.3vw,4rem);}
+  #applications .twin-capabilities {grid-template-columns:repeat(2,minmax(0,1fr));}
+  #applications .twin-capability {border-bottom:1px solid var(--tailu-line);min-height:17rem;}
+  #applications .twin-capability:nth-child(even) {border-right:0;}
+  #applications .twin-capability:nth-child(n+3) {border-bottom:0;}
+}
+@media(max-width:780px) {
+  #applications .twin-layout {grid-template-columns:1fr; gap:3rem; margin-top:4rem;}
+  #applications .twin-copy {padding:0;}
+  #applications .twin-headline {font-size:clamp(2.9rem,7.3vw,4.7rem);}
+  #applications .twin-official-logo {width:min(64vw,24rem);margin-bottom:3rem;}
+}
+@media(max-width:550px) {
+  #applications .section-frame span:last-child {display:none;}
+  #applications .twin-kicker {font-size:.58rem;margin-bottom:2.2rem;}
+  #applications .twin-headline {font-size:clamp(2.48rem,10.4vw,3.4rem);}
+  #applications .twin-tagline {margin:1.9rem 0 1rem; font-size:1.2rem;}
+  #applications .twin-description {font-size:.88rem; line-height:1.95;}
+  #applications .twin-meta {font-size:.54rem;}
+  #applications .twin-capability-intro {gap:1rem;padding-bottom:1.5rem;}
+  #applications .twin-capability-intro h3 {font-size:clamp(1.65rem,6vw,2.4rem);min-width:100%;}
+  #applications .twin-capability-intro>span {font-size:.54rem;}
+  #applications .twin-capabilities {grid-template-columns:1fr;}
+  #applications .twin-capability {border-right:0;min-height:0!important; padding:1.5rem 0 2.6rem!important;border-bottom:1px solid var(--tailu-line)!important;}
+  #applications .twin-capability:last-child {border-bottom:0!important;}
+  #applications .twin-capability h4 {margin:.8rem 0 .6rem;}
+  #applications .twin-capability__en {position:static;display:block;margin-top:1rem;}
+  #applications .twin-footnote {flex-direction:column;align-items:flex-start;margin-top:2.5rem;}
+}
+@media(prefers-reduced-motion:reduce) {
+ #applications .twin-layout,#applications .twin-capability-intro,#applications .twin-capabilities,#applications .section-frame {opacity:1!important;transform:none!important;}
+ #applications .emote-rain-item {will-change:auto;} 
+}

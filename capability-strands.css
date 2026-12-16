@@ -1,0 +1,70 @@
+/* EDMOR capability visual — React Bits Strands GLSL adapted to Vanilla WebGL2.
+   No orb, no enclosing box, EDMOR blue palette only. */
+#capabilities .capability-art {
+  position: relative;
+  min-height: clamp(31rem, 43vw, 39rem);
+  border: 0;
+  background: transparent;
+  isolation: isolate;
+  overflow: hidden;
+}
+#capabilities .capability-art::before,
+#capabilities .capability-art::after { display: none; }
+#capabilities .capability-strands-canvas,
+#capabilities .capability-strands-static {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+#capabilities .capability-strands-canvas {
+  z-index: 1;
+  display: block;
+  opacity: 0;
+  transition: opacity 1.3s cubic-bezier(.22,1,.36,1);
+  -webkit-mask-image: radial-gradient(ellipse 78% 68% at 53% 51%,#000 34%,transparent 100%);
+  mask-image: radial-gradient(ellipse 78% 68% at 53% 51%,#000 34%,transparent 100%);
+  pointer-events: auto;
+}
+#capabilities .capability-art.is-webgl-ready .capability-strands-canvas { opacity: .96; }
+#capabilities .capability-strands-static {
+  z-index: 0;
+  opacity: .85;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse 37% 24% at 54% 49%,rgba(0,102,170,.16),transparent 86%),
+    linear-gradient(transparent,transparent);
+}
+#capabilities .capability-art.is-webgl-ready .capability-strands-static { opacity: .22; }
+#capabilities .capability-art__serial {
+  z-index: 3;
+  top: clamp(.8rem,2vw,1.4rem);
+  left: clamp(.8rem,2vw,1.4rem);
+  color: rgba(148,203,230,.075);
+  font-size: clamp(5rem,10vw,8rem);
+  pointer-events: none;
+}
+#capabilities .capability-art__overline {
+  z-index: 3;
+  bottom: 3.65rem;
+  left: clamp(.8rem,2vw,1.4rem);
+  color: rgba(245,245,245,.37);
+  pointer-events: none;
+}
+#capabilities .capability-art__label {
+  z-index: 3;
+  bottom: 1.6rem;
+  left: clamp(.8rem,2vw,1.4rem);
+  color: var(--blue-light,#94cbe6);
+  pointer-events: none;
+}
+@media(max-width:900px) {
+  #capabilities .capability-art { min-height: 25rem; }
+}
+@media(max-width:700px) {
+  #capabilities .capability-art { min-height: 23rem; margin-top: 2rem; }
+  #capabilities .capability-art__serial { font-size: 5rem; }
+}
+@media(prefers-reduced-motion:reduce) {
+  #capabilities .capability-strands-canvas { transition: none; }
+}
